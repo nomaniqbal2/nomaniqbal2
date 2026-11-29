@@ -16,20 +16,20 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 I'm a 19-year-old **BSIT student and graphic designer from Pakistan**. Through my brand **Learn With Noman**, I share free notes, templates, design resources and guidance to help students learn digital skills and grow.
 
 Right now I'm learning **web development** (HTML, CSS, JavaScript) and building small apps and websites along the way.
 
-- 🎨 Creating graphic designs and design resources
-- 📚 Sharing study notes and student guidance
-- 💻 Learning and building with HTML, CSS and JavaScript
-- 🌱 Improving a little every day
+-  Creating graphic designs and design resources
+-  Sharing study notes and student guidance
+-  Learning and building with HTML, CSS and JavaScript
+-  Improving a little every day
 
 ---
 
-## 🛠️ Skills & Tools
+##  Skills & Tools
 
 <div align="center">
 
@@ -39,19 +39,19 @@ Right now I'm learning **web development** (HTML, CSS, JavaScript) and building 
 
 ---
 
-## 🚀 Projects
+##  Projects
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| [**NomanLifeDesk**](https://nomaniqbal2.github.io/lifedesk) | Personal life-management app (PWA) for planning, habits and notes | ✅ Live |
-| [**Learn With Noman**](https://nomanlearnandgrow.blogspot.com) | Blogger website with student guides, design resources and templates | ✅ Live |
-| **NomanCalendar** | Calendar app with events, tasks and reminders | 🔧 In progress |
-| **NomanNotes** | Voice and text notes app | 🔧 In progress |
-| **BlockWorld** | Minecraft-style blocky browser game | 🔧 In progress |
+| [**NomanLifeDesk**](https://nomaniqbal2.github.io/lifedesk) | Personal life-management app (PWA) for planning, habits and notes |  Live |
+| [**Learn With Noman**](https://nomanlearnandgrow.blogspot.com) | Blogger website with student guides, design resources and templates |  Live |
+| **NomanCalendar** | Calendar app with events, tasks and reminders |  In progress |
+| **NomanNotes** | Voice and text notes app |  In progress |
+| **BlockWorld** | Minecraft-style blocky browser game | In progress |
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -68,13 +68,13 @@ Right now I'm learning **web development** (HTML, CSS, JavaScript) and building 
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always happy to learn, collaborate and share knowledge. Reach out through any platform above.
 
 <div align="center">
 
-<sub>⭐ Learn • Create • Grow ⭐</sub>
+<sub> Learn • Create • Grow </sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f766e&height=90&section=footer" width="100%" alt=""/>
 
